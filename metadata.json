@@ -1,0 +1,6 @@
+{
+  "name": "Bathinda Branch Exhibition",
+  "description": "Real-time interactive exhibition website for Bathinda Branch with personalized visitor interfaces, admin product controls, and live status syncing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
